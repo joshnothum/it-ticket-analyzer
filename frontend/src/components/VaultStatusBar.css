@@ -1,0 +1,35 @@
+.vault-status-bar {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: var(--space-sm) var(--space-lg);
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  border-bottom: var(--border-faint);
+  font-size: 12px;
+  color: var(--navy-light);
+}
+
+.vault-label {
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-size: 11px;
+}
+
+.vault-divider {
+  opacity: 0.4;
+}
+
+.vault-count {
+  font-family: var(--font-mono);
+}
+
+.vault-count--loading {
+  opacity: 0.5;
+  font-style: italic;
+}
+
+.vault-count--error {
+  color: #c0392b;
+}

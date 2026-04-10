@@ -1,0 +1,129 @@
+.intake-form-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.section-header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: 22px;
+  color: var(--navy);
+}
+
+.section-subtitle {
+  font-size: 13px;
+  color: var(--navy-light);
+  opacity: 0.8;
+}
+
+.intake-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.field-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.field-label {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--navy);
+}
+
+.field-input,
+.field-textarea {
+  width: 100%;
+  padding: var(--space-sm) var(--space-md);
+  background: var(--cream);
+  border: var(--border);
+  border-radius: var(--radius);
+  color: var(--navy);
+  font-size: 13px;
+  line-height: 1.5;
+  resize: vertical;
+  transition: border-color 0.15s;
+  outline: none;
+}
+
+.field-input:focus,
+.field-textarea:focus {
+  border-color: var(--navy-light);
+  box-shadow: 0 0 0 2px rgba(27, 42, 74, 0.1);
+}
+
+.field-input::placeholder,
+.field-textarea::placeholder {
+  color: var(--navy);
+  opacity: 0.35;
+}
+
+.field-input:disabled,
+.field-textarea:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.intake-error {
+  padding: var(--space-sm) var(--space-md);
+  border: 1px solid #c0392b;
+  border-radius: var(--radius);
+  color: #c0392b;
+  font-size: 13px;
+  background: rgba(192, 57, 43, 0.05);
+}
+
+.intake-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  padding-top: var(--space-xs);
+}
+
+/* ── Buttons ─────────────────────────────────────────────────────────── */
+.btn {
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  border: var(--border);
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background-color: var(--navy);
+  color: var(--cream);
+  border-color: var(--navy);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: var(--navy-light);
+  border-color: var(--navy-light);
+}
+
+.btn-ghost {
+  background-color: transparent;
+  color: var(--navy);
+}
+
+.btn-ghost:hover:not(:disabled) {
+  background-color: var(--cream-dark);
+}

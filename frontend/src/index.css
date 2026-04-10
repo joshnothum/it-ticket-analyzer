@@ -1,0 +1,67 @@
+/* ── Design tokens ─────────────────────────────────────────────────────── */
+:root {
+  --cream:       #F5F0E8;
+  --cream-dark:  #E8E0CC;
+  --navy:        #1B2A4A;
+  --navy-light:  #2E4270;
+  --yellow:      #F0D060;
+
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-mono:    'DM Mono', 'Courier New', monospace;
+
+  --border:       1px solid var(--navy);
+  --border-faint: 1px solid var(--cream-dark);
+
+  --radius: 2px;
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-xxl: 64px;
+}
+
+/* ── Reset ─────────────────────────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ── Base ──────────────────────────────────────────────────────────────── */
+html, body {
+  min-height: 100vh;
+  background-color: var(--cream);
+  color: var(--navy);
+  font-family: var(--font-mono);
+  font-size: 14px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+a { color: var(--navy); }
+
+button { font-family: var(--font-mono); cursor: pointer; }
+
+input, textarea { font-family: var(--font-mono); }
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
